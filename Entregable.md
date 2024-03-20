@@ -1,7 +1,7 @@
 ## Modelo Verbal definitivo
-# El proyecto implica el desarrollo de una plataforma web que permita a empresas y organizadores publicar y gestionar eventos en Medellín. Los usuarios podrán registrarse como organizadores o asistentes, publicar eventos con detalles específicos, buscar y filtrar eventos según sus preferencias, registrarse y participar en eventos de interés, así como interactuar entre sí mediante comentarios y calificaciones. Los actores involucrados incluyen administradores del sistema, organizadores de eventos y asistentes. El beneficio radica en proporcionar una herramienta centralizada para promover y administrar eventos, mejorando la accesibilidad y visibilidad de los mismos, y potencialmente generando ingresos adicionales a través de ventas de entradas y patrocinios.
+El proyecto implica el desarrollo de una plataforma web que permita a empresas y organizadores publicar y gestionar eventos en Medellín. Los usuarios podrán registrarse como organizadores o asistentes, publicar eventos con detalles específicos, buscar y filtrar eventos según sus preferencias, registrarse y participar en eventos de interés, así como interactuar entre sí mediante comentarios y calificaciones. Los actores involucrados incluyen administradores del sistema, organizadores de eventos y asistentes. El beneficio radica en proporcionar una herramienta centralizada para promover y administrar eventos, mejorando la accesibilidad y visibilidad de los mismos, y potencialmente generando ingresos adicionales a través de ventas de entradas y patrocinios.
 
-## Digrama de clases
+## Diagrama de clases
 ![Clase UML](https://github.com/Polnareff69/PaParchar/assets/93103975/cb896e71-fc19-4989-bcf4-8674e048f9ec)
 
 
